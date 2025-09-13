@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.btn-grow{
+    @apply cursor-pointer transform transition-all duration-150 hover:scale-125;;
+}
